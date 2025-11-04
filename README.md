@@ -1,21 +1,42 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+  <img 
+    width="1200" 
+    height="475" 
+    alt="GHBanner" 
+    src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" 
+  />
 </div>
 
-# Run and deploy your AI Studio app
+# 📰 Social Blog Publisher
 
-This contains everything you need to run your app locally.
+An AI-powered blog publishing tool that helps you create, edit, and publish content seamlessly across multiple platforms.  
+Built with **Node.js**, **Next.js**, and **Gemini API** integration through **AI Studio**.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1djDQVTgOGfQI2vkGmfLFH-2BYTeMIw6I
+---
 
-## Run Locally
+## 🚀 Run & Deploy Your AI Studio App
 
-**Prerequisites:**  Node.js
+This repository includes everything needed to run your app locally or deploy it to a cloud environment.
 
+👉 **View in AI Studio:**  
+[https://ai.studio/apps/drive/1djDQVTgOGfQI2vkGmfLFH-2BYTeMIw6I](https://ai.studio/apps/drive/1djDQVTgOGfQI2vkGmfLFH-2BYTeMIw6I)
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-# social-blog-publisher
+---
+
+## 🧠 Features
+
+- ✍️ AI-assisted blog writing using Gemini API  
+- 🗞️ Multi-platform publishing integration  
+- 🧰 Local and cloud deployment support  
+- ⚡ Real-time content preview  
+- 🛠️ Developer-friendly setup  
+
+---
+
+## 💻 Run Locally
+
+**Prerequisite:** [Node.js](https://nodejs.org)
+
+1. **Install dependencies:**
+   ```bash
+   npm install
