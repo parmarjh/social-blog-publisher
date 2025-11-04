@@ -1,0 +1,5 @@
+{
+  "name": "Social Blog Publisher",
+  "description": "A web application to write a blog post once and publish it to multiple social media platforms like Facebook, LinkedIn, Medium, and X with a single click.",
+  "requestFramePermissions": []
+}
