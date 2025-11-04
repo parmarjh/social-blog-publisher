@@ -3,7 +3,7 @@
     width="1200" 
     height="475" 
     alt="GHBanner" 
-    src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" 
+    src=
   />
 </div>
 
@@ -18,8 +18,6 @@ Built with **Node.js**, **Next.js**, and **Gemini API** integration through **AI
 
 This repository includes everything needed to run your app locally or deploy it to a cloud environment.
 
-👉 **View in AI Studio:**  
-[https://ai.studio/apps/drive/1djDQVTgOGfQI2vkGmfLFH-2BYTeMIw6I](https://ai.studio/apps/drive/1djDQVTgOGfQI2vkGmfLFH-2BYTeMIw6I)
 
 ---
 
